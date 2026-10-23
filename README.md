@@ -16,3 +16,10 @@ terms and laws that apply to you.
 - `optional` fields are written as plain proto3 fields.
 - Oneof group names come from the client's generated code, so their casing may be different from the original.
 
+# Note
+
+If you use code from this project, please credit [capyb22222](https://github.com/capyb22222) somewhere in your project.
+
+# Support
+
+If you like the project, you can support me on [Ko-fi](https://ko-fi.com/capyb2222).
